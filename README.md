@@ -3,6 +3,15 @@
 在宅介護をする家族向けの介護記録 LINE Bot。  
 日々の体調・服薬・食事などをLINEで手軽に記録でき、AIが期間別のサマリーを返します。
 
+<p align="center">
+  <img src="docs/images/record_vital.jpeg" width="240" alt="バイタル記録とリッチメニュー">
+  <img src="docs/images/summary.jpeg" width="240" alt="今月のまとめ">
+  <img src="docs/images/consult.jpeg" width="240" alt="医師への相談文">
+</p>
+<p align="center">
+  <sub>記録・リッチメニュー ／ 今月のまとめ ／ 医師への相談文</sub>
+</p>
+
 ## 機能
 
 - 自由記述による介護記録（AIがやさしく返答・要約）
